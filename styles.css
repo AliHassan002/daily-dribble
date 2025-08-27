@@ -1,0 +1,55 @@
+.content{
+    display: block;
+    width:380px;
+    margin: 0 auto;
+    border: 3px solid #121212;
+    padding: 20px 40px;
+}
+
+h1 {
+    display: block;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bolder;
+    color: #121212; 
+}
+
+.image {  
+     width:380px;
+     border:3px solid #121212;
+}
+
+.btn-email{
+    display: block;
+    margin: 8px auto;
+    border: 3px solid #121212;
+    padding: 8px 30px;
+    background-color: white;
+    color: gray;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.btn-join {
+    display: block;
+    margin: 8px auto;
+    border: 3px solid #121212;
+    padding: 8px 62px;
+    background-color: #121212;
+    color: aliceblue;
+    font-size: small;
+    font-weight: bold;
+}
+
+span {
+    display:block;
+    width: 155px;
+    margin: 18px auto;
+    color: #121212;
+    font-size: 13px;
+}
+
+.terms {
+    color: #121212;
+}
+
